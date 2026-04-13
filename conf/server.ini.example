@@ -1,0 +1,8 @@
+[Test_Env]
+host = http://your-test-server:port/
+
+[Dev_Env]
+host = http://your-dev-server:port/
+
+[data]
+token =

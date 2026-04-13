@@ -1,0 +1,14 @@
+name: pytest-api-framework
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.13
+  - pytest
+  - requests
+  - pyyaml
+  - pip
+  - pip:
+      - allure-pytest
+      - jsonpath
+      - faker

@@ -1,0 +1,18 @@
+-
+  login:
+    method: post
+    path: user_services/login
+    json:
+      username: user1
+      password: password123
+
+  userInfo:
+    method: get
+    path: user_services/user_info
+
+  addBalance:
+    method: post
+    path: add_balance
+    json:
+      amount: 100
+      user_id:

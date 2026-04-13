@@ -1,0 +1,13 @@
+-
+  login:
+    method: post
+    path: user_services/login
+    json:
+      username: user1
+      password: password123
+
+  userInfo:
+    method: get
+    path: user_services/user_info
+    headers:
+      Authorization:
